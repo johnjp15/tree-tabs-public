@@ -38,4 +38,4 @@ One developer, as an independent project. Much of it is written with Claude Code
 
 ---
 
-© 2026 johnjp15. All rights reserved. Not made by or affiliated with Google. Google Chrome is a trademark of Google LLC.
+Not made by or affiliated with Google.
