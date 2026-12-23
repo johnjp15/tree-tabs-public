@@ -1,0 +1,22 @@
+name: Report a problem
+description: Something went wrong, looked wrong, or didn't do what you expected.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public: anyone can read what you write here. Leave out anything private, and don't add the log here: it lists your tabs."
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, and what went wrong. A screenshot helps; check it for private tabs first, then drag it in or paste it.
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: Version and settings
+      description: Tree Tabs fills this in when you use its Report on GitHub button. Otherwise, your Chrome version and computer are enough.
+    validations:
+      required: false
