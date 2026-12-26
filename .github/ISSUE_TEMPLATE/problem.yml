@@ -17,6 +17,6 @@ body:
     id: about
     attributes:
       label: Version and settings
-      description: Tree Tabs fills this in when you use its Report on GitHub button. Otherwise, your Chrome version and computer are enough.
+      description: Slightly Better Tabs fills this in when you use its Report on GitHub button. Otherwise, your Chrome version and computer are enough.
     validations:
       required: false
